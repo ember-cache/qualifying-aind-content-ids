@@ -2,3 +2,8 @@
 	path = sourcedata/qualifying-lfp-content-ids
 	url = https://github.com/ember-cache/qualifying-lfp-content-ids.git
 	datalad-url = https://github.com/ember-cache/qualifying-lfp-content-ids.git
+	branch = derivatives
+[submodule "sourcedata/content-id-to-usage-dandiset-path"]
+	path = sourcedata/content-id-to-usage-dandiset-path
+	url = https://github.com/ember-cache/content-id-to-usage-dandiset-path.git
+	datalad-url = https://github.com/ember-cache/content-id-to-usage-dandiset-path.git
