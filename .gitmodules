@@ -1,0 +1,4 @@
+[submodule "sourcedata/qualifying-lfp-content-ids"]
+	path = sourcedata/qualifying-lfp-content-ids
+	url = https://github.com/ember-cache/qualifying-lfp-content-ids.git
+	datalad-url = https://github.com/ember-cache/qualifying-lfp-content-ids.git
