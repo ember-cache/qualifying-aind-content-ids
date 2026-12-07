@@ -15,4 +15,5 @@
 	branch = derivatives
 [submodule "workspace"]
 	path = workspace
-	url = ./workspace
+	url = ../qualifying-aind-content-ids.git
+	datalad-url = https://github.com/ember-cache/qualifying-aind-content-ids.git
