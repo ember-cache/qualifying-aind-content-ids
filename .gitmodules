@@ -7,3 +7,8 @@
 	path = sourcedata/content-id-to-usage-dandiset-path
 	url = https://github.com/ember-cache/content-id-to-usage-dandiset-path.git
 	datalad-url = https://github.com/ember-cache/content-id-to-usage-dandiset-path.git
+	branch = derivatives
+[submodule "sourcedata/content-id-to-valid-nwb-file"]
+	path = sourcedata/content-id-to-valid-nwb-file
+	url = https://github.com/ember-cache/content-id-to-valid-nwb-file.git
+	datalad-url = https://github.com/ember-cache/content-id-to-valid-nwb-file.git
