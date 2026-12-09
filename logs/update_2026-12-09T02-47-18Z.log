@@ -1,0 +1,12 @@
+2026-12-09T02:47:18Z INFO Logging to /tmp/logs/update_2026-12-09T02-47-18Z.log.
+2026-12-09T02:47:18Z INFO Update qualifying-aind-content-ids (base directory /tmp).
+2026-12-09T02:47:19Z INFO Processing 6 items (2 already recorded).
+2026-12-09T02:47:20Z INFO [1/6] 03d024fa-31f7-4a5e-8d5b-45eeb217bcfa: qualifies; 1.4 s; peak memory 116 MiB.
+2026-12-09T02:47:21Z INFO [2/6] 0cb21c02-3836-42bd-bef6-0e5f2ee00ba6: qualifies; 1.3 s; peak memory 116 MiB.
+2026-12-09T02:47:23Z INFO [3/6] 76894f46-8500-494b-8d3d-4af1100dd5ca: qualifies; 1.3 s; peak memory 116 MiB.
+2026-12-09T02:47:24Z INFO [4/6] 892847a1-0184-42b9-9331-c13bb8fc5854: qualifies; 1.3 s; peak memory 116 MiB.
+2026-12-09T02:47:25Z INFO [5/6] 9a99bdc7-0c5a-460b-8cda-03eb90f8881c: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:47:26Z INFO [6/6] b1e27da1-f7e6-4f56-a38a-b5836fa6b60d: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:47:27Z INFO Wrote 8 records to /tmp/derivatives/qualifying_aind_content_ids.zarr (6 new, 0 failed) in 0.1 min (peak memory 137 MiB).
+2026-12-09T02:47:27Z INFO Batch summary: considered=6 new=6 failed=0 left=0 stopped=none
+2026-12-09T02:47:27Z INFO Progress: 8 of 8 candidates recorded (100.0%).
