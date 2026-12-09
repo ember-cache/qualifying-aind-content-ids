@@ -1,0 +1,53 @@
+2026-12-09T02:50:12Z INFO Logging to /tmp/logs/update_2026-12-09T02-50-12Z.log.
+2026-12-09T02:50:12Z INFO Update qualifying-aind-content-ids (base directory /tmp).
+2026-12-09T02:50:13Z INFO Processing 47 items (8 already recorded).
+2026-12-09T02:50:15Z INFO [1/47] 00488755-7a28-4e63-a62a-ebc06cfa503f: qualifies; 1.4 s; peak memory 116 MiB.
+2026-12-09T02:50:16Z INFO [2/47] 00703751-7379-4e6d-8441-8df3fb13053c: qualifies; 1.5 s; peak memory 116 MiB.
+2026-12-09T02:50:18Z INFO [3/47] 04a8a867-5249-4c1b-b44b-68db686e649e: qualifies; 1.9 s; peak memory 116 MiB.
+2026-12-09T02:50:19Z INFO [4/47] 060ada1f-77a9-43ce-a4ed-4f70e07722be: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:50:21Z INFO [5/47] 068956bd-a2bd-4ee8-a1dd-a1fb88fba31f: qualifies; 1.9 s; peak memory 116 MiB.
+2026-12-09T02:50:23Z INFO [6/47] 0a31ed91-239c-4a64-a43e-df1aa57cab7d: qualifies; 1.9 s; peak memory 116 MiB.
+2026-12-09T02:50:24Z INFO [7/47] 0ac16d0e-f655-4a9f-affd-5fd10f9c567c: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:50:26Z INFO [8/47] 0bc730c7-da87-4745-9202-22184406c2cd: qualifies; 1.9 s; peak memory 116 MiB.
+2026-12-09T02:50:28Z INFO [9/47] 0c929321-f288-4baf-87d4-e696871cad02: qualifies; 2.0 s; peak memory 116 MiB.
+2026-12-09T02:50:30Z INFO [10/47] 102e16d7-76d8-458e-a067-cca2c65bbf01: qualifies; 1.4 s; peak memory 116 MiB.
+2026-12-09T02:50:31Z INFO [11/47] 119cf2f2-12e9-46a4-8135-f1952b299f00: qualifies; 1.7 s; peak memory 116 MiB.
+2026-12-09T02:50:33Z INFO [12/47] 143f6eec-fd74-4115-9d19-404adb646199: qualifies; 1.6 s; peak memory 116 MiB.
+2026-12-09T02:50:35Z INFO [13/47] 15de15b7-29d5-4d23-8fc7-a64cfa6f8a0c: qualifies; 2.2 s; peak memory 116 MiB.
+2026-12-09T02:50:37Z INFO [14/47] 16948ec6-a61e-479e-a7f7-ec0c8bd0a975: qualifies; 1.5 s; peak memory 116 MiB.
+2026-12-09T02:50:38Z INFO [15/47] 180d8423-40e2-4555-9b8b-1546a2e43df0: qualifies; 1.3 s; peak memory 116 MiB.
+2026-12-09T02:50:40Z INFO [16/47] 1bc0918a-b5eb-4c1e-a30d-bf278c8ea13c: qualifies; 1.9 s; peak memory 116 MiB.
+2026-12-09T02:50:41Z INFO [17/47] 1c0a5b76-425a-46a6-98c7-94f2e66ecb50: qualifies; 1.1 s; peak memory 116 MiB.
+2026-12-09T02:50:43Z INFO [18/47] 1c9fea04-3783-47fe-810d-5989fb93c0fe: qualifies; 2.0 s; peak memory 116 MiB.
+2026-12-09T02:50:45Z INFO [19/47] 1d2b3ccf-7b05-4653-85aa-fad7bc3db821: qualifies; 1.9 s; peak memory 116 MiB.
+2026-12-09T02:50:46Z INFO [20/47] 202d89b7-33ac-454c-9041-cfdf0e2eae24: qualifies; 1.4 s; peak memory 116 MiB.
+2026-12-09T02:50:48Z INFO [21/47] 244d83a0-bc8c-4bf9-82c8-7232fb1bc5e4: qualifies; 1.8 s; peak memory 116 MiB.
+2026-12-09T02:50:49Z INFO [22/47] 246bca26-62c8-41a8-a51b-9dc32a9e3889: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:50:51Z INFO [23/47] 24d27a17-fc1d-499e-b1b9-847daa0e308b: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:50:53Z INFO [24/47] 24d75d10-3a67-49d7-a032-64080b46ae92: qualifies; 2.0 s; peak memory 116 MiB.
+2026-12-09T02:50:54Z INFO [25/47] 253ce748-748d-482a-9708-1bab2e017ae8: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:50:55Z INFO [26/47] 2e2f69f5-9207-4471-9e28-eae6f2d780cd: qualifies; 1.7 s; peak memory 116 MiB.
+2026-12-09T02:50:57Z INFO [27/47] 34ee34e1-ff7e-47cd-91a2-072361de8f34: qualifies; 1.9 s; peak memory 116 MiB.
+2026-12-09T02:50:58Z INFO [28/47] 34f9262b-229b-421b-abf4-b7ac029d5ced: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:51:00Z INFO [29/47] 39e94412-69a9-47b2-bd18-25397ff2e60f: qualifies; 1.7 s; peak memory 116 MiB.
+2026-12-09T02:51:02Z INFO [30/47] 3fcc8b6e-40fe-44ae-b3bb-0887bae0faca: qualifies; 1.8 s; peak memory 116 MiB.
+2026-12-09T02:51:03Z INFO [31/47] 42cf54b8-77b6-42ce-a375-eba8c5c14e95: qualifies; 1.3 s; peak memory 116 MiB.
+2026-12-09T02:51:05Z INFO [32/47] 43d2d763-1a45-474f-b295-100bda6b1fa9: qualifies; 1.9 s; peak memory 116 MiB.
+2026-12-09T02:51:06Z INFO [33/47] 4a3b084e-0e86-49b7-924e-5dde32404b6e: qualifies; 1.3 s; peak memory 116 MiB.
+2026-12-09T02:51:08Z INFO [34/47] 4faa69ac-55a3-43f3-966d-f12ee25af1b4: qualifies; 1.7 s; peak memory 116 MiB.
+2026-12-09T02:51:09Z INFO [35/47] 50130732-8755-411c-9471-3e6425057771: qualifies; 1.1 s; peak memory 116 MiB.
+2026-12-09T02:51:11Z INFO [36/47] 54fc38cd-ac4f-4cea-9e7c-5a4c41a30ad8: qualifies; 1.6 s; peak memory 116 MiB.
+2026-12-09T02:51:13Z INFO [37/47] 5a7199e9-0460-49d8-805c-064ecf71e6de: qualifies; 2.0 s; peak memory 116 MiB.
+2026-12-09T02:51:15Z INFO [38/47] 5acfd34c-4feb-4b8c-bd70-3f0bd40ddb78: qualifies; 1.8 s; peak memory 116 MiB.
+2026-12-09T02:51:16Z INFO [39/47] 5d2a3ddf-94ea-42cf-b4f3-170bd37697ed: qualifies; 1.4 s; peak memory 116 MiB.
+2026-12-09T02:51:18Z INFO [40/47] 5d919382-e0f0-44fb-913b-54d8b81d15ee: qualifies; 1.8 s; peak memory 116 MiB.
+2026-12-09T02:51:20Z INFO [41/47] 5f890497-2593-451d-af60-86cc7881c5e1: qualifies; 1.8 s; peak memory 116 MiB.
+2026-12-09T02:51:21Z INFO [42/47] 604c5a3b-59a2-4e55-8f50-226a8e6e6cd2: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:51:23Z INFO [43/47] 613187b0-3333-4f9c-a8a4-c8aaa465247c: qualifies; 1.7 s; peak memory 116 MiB.
+2026-12-09T02:51:24Z INFO [44/47] 689f192c-7e22-4bc2-b26a-aa637afdf95e: qualifies; 1.8 s; peak memory 116 MiB.
+2026-12-09T02:51:26Z INFO [45/47] 6c574afe-cc3c-48b0-a4d6-6daf93387e30: qualifies; 1.2 s; peak memory 116 MiB.
+2026-12-09T02:51:27Z INFO [46/47] 73bcdbcd-466b-47ff-9b5e-4cf0996da127: qualifies; 1.8 s; peak memory 116 MiB.
+2026-12-09T02:51:29Z INFO [47/47] 7bf03681-73f6-4911-b1b3-be5dda232b35: qualifies; 1.4 s; peak memory 116 MiB.
+2026-12-09T02:51:29Z INFO Wrote 55 records to /tmp/derivatives/qualifying_aind_content_ids.zarr (47 new, 0 failed) in 1.3 min (peak memory 141 MiB).
+2026-12-09T02:51:29Z INFO Batch summary: considered=47 new=47 failed=0 left=0 stopped=none
+2026-12-09T02:51:29Z INFO Progress: 55 of 55 candidates recorded (100.0%).
