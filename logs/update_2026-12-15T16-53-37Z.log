@@ -1,0 +1,6 @@
+2026-12-15T16:53:37Z INFO Logging to /tmp/logs/update_2026-12-15T16-53-37Z.log.
+2026-12-15T16:53:37Z INFO Update qualifying-aind-content-ids (base directory /tmp).
+2026-12-15T16:53:38Z INFO Processing 0 items (155 already recorded).
+2026-12-15T16:53:39Z INFO Wrote 155 records to /tmp/derivatives/qualifying_aind_content_ids.zarr (0 new, 0 failed) in 0.0 min (peak memory 118 MiB).
+2026-12-15T16:53:39Z INFO Batch summary: considered=0 new=0 failed=0 left=0 stopped=none
+2026-12-15T16:53:39Z INFO Progress: 155 of 155 candidates recorded (100.0%).
