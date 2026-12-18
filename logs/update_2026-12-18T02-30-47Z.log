@@ -1,0 +1,8 @@
+2026-12-18T02:30:47Z INFO Logging to /tmp/logs/update_2026-12-18T02-30-47Z.log.
+2026-12-18T02:30:47Z INFO Update qualifying-aind-content-ids (base directory /tmp).
+2026-12-18T02:30:47Z INFO Processing 2 items (156 already recorded).
+2026-12-18T02:30:51Z INFO [1/2] 8281c401-6211-4cd6-8c99-1ca944920c7b: qualifies; 3.3 s; peak memory 118 MiB.
+2026-12-18T02:30:54Z INFO [2/2] fc4adb63-5449-4cf6-a9a9-90978343a0aa: qualifies; 3.8 s; peak memory 118 MiB.
+2026-12-18T02:30:55Z INFO Wrote 158 records to /tmp/derivatives/qualifying_aind_content_ids.zarr (2 new, 0 failed) in 0.1 min (peak memory 138 MiB).
+2026-12-18T02:30:55Z INFO Batch summary: considered=2 new=2 failed=0 left=0 stopped=none
+2026-12-18T02:30:55Z INFO Progress: 158 of 158 candidates recorded (100.0%).
